@@ -1,16 +1,16 @@
 {
-  "version": "1.0.9",
-  "date": "2026-11-18T18:39:17.530Z",
-  "notes": "## YouTube Tool Studio 1.0.9\n\n### Thời gian: một định dạng hh:mm:ss\n- Mọi ô thời gian (Intro, thời lượng nhân, đoạn cắt, thời điểm lấy thumbnail, logo / chữ, khoảng cách âm thanh nền…) nay là **hh:mm:ss** — bỏ phần khung hình để hiển thị thống nhất, tránh sai lệch. Cách gõ giữ nguyên: từ trái sang phải, bấm vào chữ số để sửa, ←/→, ↑/↓, dán `1:23` hoặc số giây.\n- Thời lượng tệp, thời gian còn lại (ETA) và thông báo cũng hiện hh:mm:ss.\n- Thiết lập đã lưu từ bản trước vẫn dùng được (tự làm tròn về giây).\n\n### Thông báo\n- Tiến trình bị hủy giữa chừng nhưng đã xong một phần → vẫn báo “Đã dừng — xong một phần”.\n- Tác vụ AI chạy bằng API key bị lỗi → thông báo “Tác vụ AI lỗi” (chỉnh ở Cài đặt → Thông báo).\n- Tải bản cập nhật ứng dụng lỗi giữa chừng → có thông báo.",
+  "version": "1.1.1",
+  "date": "2026-11-22T16:34:25.627Z",
+  "notes": "Bản 1.1.1: Đồng bộ YouTube Studio chạy ẩn một nút; Kết nối Chrome & YouTube Studio gọn một hàng (có xin phép, pop-up tiến trình); sửa Chrome treo / lỗi chữ; pop-up cập nhật; Lớp phủ + Đếm ngược; âm thanh thêm vào mặc định 85%; Áp dụng tất cả thống nhất; Quy trình lên lịch; bảng Thành phần gọn.",
   "exe": {
-    "url": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.0.9/YouTubeToolStudio.exe",
-    "sha256": "5883a88497d072115860fc6ec0ac70e5e1838040460cb1c8611119a13c05a695",
-    "size": 106617856
+    "url": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.1.1/YouTubeToolStudio.exe",
+    "sha256": "c8e309f6329f3740e1f53c3ee891688f578735de655dc7cb963a40bc52bf280e",
+    "size": 107066880
   },
   "setup": {
-    "url": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.0.9/YouTubeToolStudio-Setup.exe",
-    "sha256": "294be490d05caa90c1c3753ac4f5a74ae934bd726aadedf1ea9672dffe3b124d",
-    "size": 106795008
+    "url": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.1.1/YouTubeToolStudio-Setup.exe",
+    "sha256": "e5102b2c3ac78a7a9d515b9406df2d5383dc4670c098bf6132834ea212e3bcd4",
+    "size": 107245056
   },
   "licenseServer": "https://script.google.com/macros/s/AKfycbz4-2FWioPsjAeBMyIRYXGVJ5LlyqL45iS7IuyOhVEJJgHb9pJLSaOg6ffbMIIA3Cid/exec"
 }
