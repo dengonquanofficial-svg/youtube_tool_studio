@@ -1,29 +1,35 @@
 {
-  "version": "1.3.3",
-  "date": "2026-12-08T09:30:55.933Z",
-  "notes": "YouTube Tool Studio v1.3.3:\n- Mở mặc định Quy trình tự động & Marketing cho gói Ultra.\n- Vá lỗi tràn khung chọn chế độ trong Thêm tiến trình (Video).\n- Sửa nút Áp dụng gói mới & Tải lại sau khi đổi bản quyền.\n- Tự bật pop-up thông báo khi có bản cập nhật mới kèm thanh tiến trình tải trực tiếp (% / MB / tốc độ).\n- Cập nhật màn hình Splash & thông báo xanh đúng phiên bản v1.3.3 sau nâng cấp.\n- Vá chống nhảy cuộn, tinh giản Canvas Quy trình & Node AI, cô lập cảnh báo Extension.",
+  "version": "1.4.4",
+  "date": "2026-12-09T16:11:46.615Z",
+  "notes": "v1.4.4: Chuan hoa mau nut toan app (D250) va Chi tiet bai Marketing phang, mo phang 6 bang Ket noi AI (an path ao, cai 1 cham an toan), canh bao roi tab khi dang Them tien trinh do, cot Dung luong trong chi tiet tien trinh, va tinh gon Canvas Quy trinh.",
   "setup": {
     "file": "YouTubeToolStudio-Setup.exe",
-    "sha256": "479a82da8672a20119fa320f3d5ea3c83528dfb15cd06b0ab2266a7c315dac62",
-    "size": 121124357,
-    "url": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.3.3/YouTubeToolStudio-Setup.exe"
+    "sha256": "dde89f9167f4243383ff3e59aeae3fc6dd744485b50bc76c740fc1a09e120fc6",
+    "size": 121273712,
+    "url": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.4.4/YouTubeToolStudio-Setup.exe"
   },
   "velopack": {
     "channel": "win",
     "packId": "YouTubeToolStudioApp",
-    "feedUrl": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.3.3/releases.win.json",
+    "feedUrl": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.4.4/releases.win.json",
     "full": {
-      "file": "YouTubeToolStudioApp-1.3.3-full.nupkg",
-      "sha256": "bb1d1a925aa85fbd8c8859320a16dda72c2f555b62a219b5caab490347c01aaa",
-      "size": 113476101,
-      "url": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.3.3/YouTubeToolStudioApp-1.3.3-full.nupkg"
+      "file": "YouTubeToolStudioApp-1.4.4-full.nupkg",
+      "sha256": "0f944674b009646565f478ca1e2e9673d8c91f620a2194a347ab8534d0378a32",
+      "size": 113625456,
+      "url": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.4.4/YouTubeToolStudioApp-1.4.4-full.nupkg"
     },
-    "delta": null,
+    "delta": {
+      "file": "YouTubeToolStudioApp-1.4.4-delta.nupkg",
+      "fromVersion": "1.3.3",
+      "sha256": "ff6c3cbe2f81f4be7d0615cbdeb1fa349da0a46bd7fe6bfab94e7c059db8ffef",
+      "size": 332400,
+      "url": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.4.4/YouTubeToolStudioApp-1.4.4-delta.nupkg"
+    },
     "setup": {
       "file": "YouTubeToolStudio-Setup.exe",
-      "sha256": "479a82da8672a20119fa320f3d5ea3c83528dfb15cd06b0ab2266a7c315dac62",
-      "size": 121124357,
-      "url": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.3.3/YouTubeToolStudio-Setup.exe"
+      "sha256": "dde89f9167f4243383ff3e59aeae3fc6dd744485b50bc76c740fc1a09e120fc6",
+      "size": 121273712,
+      "url": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.4.4/YouTubeToolStudio-Setup.exe"
     }
   },
   "licenseServer": "https://script.google.com/macros/s/AKfycbz4-2FWioPsjAeBMyIRYXGVJ5LlyqL45iS7IuyOhVEJJgHb9pJLSaOg6ffbMIIA3Cid/exec"
