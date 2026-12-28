@@ -1,37 +1,37 @@
 {
-  "version": "1.5.3",
-  "date": "2026-12-27T13:27:30.223Z",
-  "notes": "YouTube Tool Studio v1.5.3 — Bản nâng cấp lớn từ v1.4.4:\n\n- Động cơ Render Pro & Chất lượng 1:1: xử lý ổn định video > 3 giờ, mã hóa 1 lượt, chạy tiếp sau sự cố, Ken Burns mượt, tải video Smart-cut cho đoạn dài >= 120s, âm thanh phụ đa lớp (tối đa 4 lớp) & giao diện Tách 3 tầng.\n- Quy trình Studio 2.0: bảng tiến độ phân đoạn từng bước + 4 tab kết quả, Canvas Node tương tác toàn tab, lưới chọn biến thể 2x2 và 4 mẫu dựng sẵn.\n- Trợ lý AI & Tác vụ AI tập trung: hỏi đáp dựa trên dữ liệu thực của ứng dụng, đề xuất kế hoạch qua thẻ xác nhận, kết nối đa nguồn AI (CLI, Web AI, Local AI, Cloud API, MCP) & giao diện nhập liệu đồng bộ.\n- Kênh YouTube nâng cấp toàn diện: Sổ kho video theo ngày, 5 tab vận hành gọn (kèm lịch Tuần/Tháng, Đa ngôn ngữ phẳng, duyệt bình luận/bài cộng đồng tại chỗ) và Cài đặt kênh tập trung.\n- Marketing & Giao diện: mở rộng chế độ Điền sẵn qua Companion Extension sang TikTok, Pinterest, X (cùng Facebook, YouTube Studio) và chuẩn hóa giao diện toàn ứng dụng (DESIGN 3.1, bảng & hộp tìm kiếm thống nhất).",
+  "version": "1.5.4",
+  "date": "2026-12-28T14:10:19.184Z",
+  "notes": "YouTube Tool Studio v1.5.4 — Bản cập nhật ổn định tải video, giao diện & quản lý kênh (cập nhật vi sai 0.25 MB từ v1.5.3):\n\n- Download Engine v2: tự động định tuyến cắt thông minh khi tải lô lớn, tách 2 pha mạng/cắt song song kèm bộ giãn nhịp chống nghẽn, cơ chế tự phục hồi lỗi 403/SABR 2 tầng ($0, hỗ trợ tùy chọn plugin bgutil cục bộ), thanh tiến độ đơn điệu 0→100% và lưu checkpoint thử lại trong 24 giờ.\n- Kênh YouTube & Sổ kho nâng cấp: mở đầu tại tab Tổng quan (kèm Khởi đầu nhanh), Cài đặt kênh 4 mục gọn với 3 công tắc thư mục độc lập (Video đăng / Source video chỉ đọc / Thumbnail), tách 2 thẻ đầu–thân ngang hàng, 6 tab chi tiết kênh, bảng Chụp Studio hợp nhất 6 cột, tự động đọc thông số ảnh/video trong kho và sửa nhận diện trùng tên tệp.\n- Marketing & Định tuyến AI: gộp 2 cấp tab Marketing, tinh gọn pop-up tạo/sửa bài 3 cột, vá triệt để lỗi nháy giao diện khi soạn bài có ảnh/video, giữ ngữ cảnh Nghiên cứu thị trường khi đổi kênh tham chiếu và đồng bộ chuẩn định tuyến AI mặc định.\n- Gói bản quyền & Giao diện: mở rộng tính năng gói Pro (7/11), bổ sung ngưỡng tối ưu video 2 tầng, đồng nhất kích thước điều khiển/bảng/pill đồng hồ trên 4 tab chính và vá các lỗi ổn định giao diện.",
   "setup": {
     "file": "YouTubeToolStudio-Setup.exe",
-    "sha256": "35b2b3d145a979c53448aa4f3ca86fe7b4f245fa68c234d55cc446fdc24859b7",
-    "size": 164547200,
-    "url": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.5.3/YouTubeToolStudio-Setup.exe"
+    "sha256": "c726364fef2cddcdc7d76de6136738821912abebd2b2dc375145f7a71f7e189f",
+    "size": 164566185,
+    "url": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.5.4/YouTubeToolStudio-Setup.exe"
   },
   "velopack": {
     "channel": "win",
     "packId": "YouTubeToolStudioApp",
-    "feedUrl": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.5.3/releases.win.json",
+    "feedUrl": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.5.4/releases.win.json",
     "full": {
-      "file": "YouTubeToolStudioApp-1.5.3-full.nupkg",
-      "sha256": "75758cb789796bfdd5f98e196ec6ae6793546a17d23c3624ec45552ae66c4272",
-      "size": 156898944,
-      "url": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.5.3/YouTubeToolStudioApp-1.5.3-full.nupkg"
+      "file": "YouTubeToolStudioApp-1.5.4-full.nupkg",
+      "sha256": "51d67b7cecca5c2a1e79f27009746e67a25f2b860e32d72d5b5f36f4c6620c54",
+      "size": 156917929,
+      "url": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.5.4/YouTubeToolStudioApp-1.5.4-full.nupkg"
     },
     "delta": {
-      "file": "YouTubeToolStudioApp-1.5.3-delta.nupkg",
-      "fromVersion": "1.4.4",
-      "sha256": "46fe9ec4f893240b8d5370932fc2839f26d26566790a0019a8c6acbe372b2e74",
-      "size": 102041083,
-      "url": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.5.3/YouTubeToolStudioApp-1.5.3-delta.nupkg"
+      "file": "YouTubeToolStudioApp-1.5.4-delta.nupkg",
+      "fromVersion": "1.5.3",
+      "sha256": "449164077c61cc8025aebaeaa2f8d88459c2558145e57ed782defa0017f97609",
+      "size": 260591,
+      "url": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.5.4/YouTubeToolStudioApp-1.5.4-delta.nupkg"
     },
     "setup": {
       "file": "YouTubeToolStudio-Setup.exe",
-      "sha256": "35b2b3d145a979c53448aa4f3ca86fe7b4f245fa68c234d55cc446fdc24859b7",
-      "size": 164547200,
-      "url": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.5.3/YouTubeToolStudio-Setup.exe"
+      "sha256": "c726364fef2cddcdc7d76de6136738821912abebd2b2dc375145f7a71f7e189f",
+      "size": 164566185,
+      "url": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.5.4/YouTubeToolStudio-Setup.exe"
     }
   },
   "licenseServer": "https://script.google.com/macros/s/AKfycbz4-2FWioPsjAeBMyIRYXGVJ5LlyqL45iS7IuyOhVEJJgHb9pJLSaOg6ffbMIIA3Cid/exec",
-  "_sig": "UIkzmTIoMPALzHqNymssCgNBklpHm1YbXRhMqo1CzGwnSCOQT90dLtftZIgk2pRa4Ch5wsj0SCSPbXPFHZm6SRh3hVN7BKRO6xHJqjRLlZJZyc4we4Iy5KXIa86tUJHdTpCeDkIyZ3vox3OXM61n1yIKuEbhOSSrEV4pl0w7MRQNRUuzQ+q9uD61xqRbmPzmJ6+EK21s7UQPs3ROZeczNz9L4WFVjJymMMnXSLj8O0ZvD2jsBrsgtzchWYWyv5OBYU1VkI2p2gagZ2APSnNN6LX0h7NyJ6ViFf0WcPzI07QkUVF9QU9hBGGcVrN0VghNvam2GaWPa0njGYibEkvbMA=="
+  "_sig": "OUUHo1VtfIP7VnMUbn3aEJ5EOS0gd0bDhrNlzpRp8y02lytvL1NkenIKKvmfR2N4+dh5mUe1w7QEAZAL9me+m4O0i2xKxtaCVelalMXZawEdUGIX9Yl0QJSvh+zb6NPOQ7CoAGlIuQE3IlkJ4pJSW0OxsbkB55/0Ftz/RvMJCKC4HanIVLmb+pqme0OSWN/urWKVBSrSd0N2hBHtAp7SsYH+oPYII8s9scopYvOSRVMQREswJtzBzRlCOKaQOC4A50YAN6DI4ToatYDYgevYxxAG18AesMunUvLrNRtCpVnoP6ETInMFOG6cyEvH8d1/0uCR4DuYns3AptKUVyRTOg=="
 }
