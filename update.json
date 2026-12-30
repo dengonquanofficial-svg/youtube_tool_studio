@@ -1,37 +1,37 @@
 {
-  "version": "1.5.4",
-  "date": "2026-12-28T14:10:19.184Z",
-  "notes": "YouTube Tool Studio v1.5.4 — Bản cập nhật ổn định tải video, giao diện & quản lý kênh (cập nhật vi sai 0.25 MB từ v1.5.3):\n\n- Download Engine v2: tự động định tuyến cắt thông minh khi tải lô lớn, tách 2 pha mạng/cắt song song kèm bộ giãn nhịp chống nghẽn, cơ chế tự phục hồi lỗi 403/SABR 2 tầng ($0, hỗ trợ tùy chọn plugin bgutil cục bộ), thanh tiến độ đơn điệu 0→100% và lưu checkpoint thử lại trong 24 giờ.\n- Kênh YouTube & Sổ kho nâng cấp: mở đầu tại tab Tổng quan (kèm Khởi đầu nhanh), Cài đặt kênh 4 mục gọn với 3 công tắc thư mục độc lập (Video đăng / Source video chỉ đọc / Thumbnail), tách 2 thẻ đầu–thân ngang hàng, 6 tab chi tiết kênh, bảng Chụp Studio hợp nhất 6 cột, tự động đọc thông số ảnh/video trong kho và sửa nhận diện trùng tên tệp.\n- Marketing & Định tuyến AI: gộp 2 cấp tab Marketing, tinh gọn pop-up tạo/sửa bài 3 cột, vá triệt để lỗi nháy giao diện khi soạn bài có ảnh/video, giữ ngữ cảnh Nghiên cứu thị trường khi đổi kênh tham chiếu và đồng bộ chuẩn định tuyến AI mặc định.\n- Gói bản quyền & Giao diện: mở rộng tính năng gói Pro (7/11), bổ sung ngưỡng tối ưu video 2 tầng, đồng nhất kích thước điều khiển/bảng/pill đồng hồ trên 4 tab chính và vá các lỗi ổn định giao diện.",
+  "version": "1.5.8",
+  "date": "2026-12-30T05:22:09.235Z",
+  "notes": "## Có gì mới ở YouTube Tool Studio 1.5.8\n\n### Bản quyền mới — Gói Free 4/14 tính năng & hạ mềm an toàn\n- Mở ngay gói **Free** với 4 tính năng cơ bản (*Tải video, Cắt video, Nối video, Âm thanh cơ bản*) không cần nhập Key.\n- **Hạ mềm tự động** về gói Free (giữ nguyên 100% dữ liệu, cấu hình và danh sách kênh) khi Key hết hạn hoặc tạm khóa.\n\n### Trợ lý Chat AI & Cài đặt AI (1.5.5 – 1.5.8)\n- **Chat AI 1 phiên = 1 AI:** giao diện Trợ lý AI toàn khung với bộ chọn Model 2 cấp, vòng Usage theo từng AI (`CLI` hoặc `Cloud API`), đính kèm thư mục an toàn và tạo Quy trình tự động.\n- **Cài đặt → AI gọn 4 tab:** *Kết nối AI · Phân công & Vận hành · Kỹ năng & Bộ chủ đề · Mẫu lệnh*, đồng bộ MCP 2 chiều cho 5 CLI (`agy`, Claude Code, Codex, Gemini, Muse), 3 App Desktop và 5 Web AI.\n- **Quality Gate, Bộ nhớ Kênh ($0) & Telegram Bot v2:** kiểm định nội dung/media tự động và duyệt tác vụ đa phương tiện 1 chạm qua Telegram.\n\n### Marketing & Nghiên cứu\n- **Cửa sổ 5 giây & nút Hủy đăng bài:** đếm ngược 5 giây và hỗ trợ hủy kịp thời trên cả 4 chế độ xem, chi tiết bài và hàng đợi (trước thời điểm chốt công khai).\n- **Analytics CSV đa tiền tệ, Tín hiệu $0 & Quy trình:** bổ sung 2 Node *Nghiên cứu* và *Nháp Marketing*, cùng lưới chọn biến thể 2×2.\n\n### Bộ cài đặt & Cập nhật vi sai\n- Bộ cài mới đổi tên gọn thành **`YouTubeToolStudio-1.5.8.exe`**.\n- Người dùng đang ở **1.5.4** chỉ tải bản vá vi sai **~0.40 MB** và tự cập nhật khi khởi động lại/thoát app, giữ nguyên 100% dữ liệu & bản quyền.",
   "setup": {
-    "file": "YouTubeToolStudio-Setup.exe",
-    "sha256": "c726364fef2cddcdc7d76de6136738821912abebd2b2dc375145f7a71f7e189f",
-    "size": 164566185,
-    "url": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.5.4/YouTubeToolStudio-Setup.exe"
+    "file": "YouTubeToolStudio-1.5.8.exe",
+    "sha256": "5c64a3b1b44eb5b4eecf0ff29aad3bb558a27d344c26e3bc6e5f5e0d62ef3b2d",
+    "size": 164804805,
+    "url": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.5.8/YouTubeToolStudio-1.5.8.exe"
   },
   "velopack": {
     "channel": "win",
     "packId": "YouTubeToolStudioApp",
-    "feedUrl": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.5.4/releases.win.json",
+    "feedUrl": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.5.8/releases.win.json",
     "full": {
-      "file": "YouTubeToolStudioApp-1.5.4-full.nupkg",
-      "sha256": "51d67b7cecca5c2a1e79f27009746e67a25f2b860e32d72d5b5f36f4c6620c54",
-      "size": 156917929,
-      "url": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.5.4/YouTubeToolStudioApp-1.5.4-full.nupkg"
+      "file": "YouTubeToolStudioApp-1.5.8-full.nupkg",
+      "sha256": "40e189c814281022d85ee4aa70d3d84d407dc209e5caa7e192863b6b7bd14fb7",
+      "size": 157156549,
+      "url": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.5.8/YouTubeToolStudioApp-1.5.8-full.nupkg"
     },
     "delta": {
-      "file": "YouTubeToolStudioApp-1.5.4-delta.nupkg",
-      "fromVersion": "1.5.3",
-      "sha256": "449164077c61cc8025aebaeaa2f8d88459c2558145e57ed782defa0017f97609",
-      "size": 260591,
-      "url": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.5.4/YouTubeToolStudioApp-1.5.4-delta.nupkg"
+      "file": "YouTubeToolStudioApp-1.5.8-delta.nupkg",
+      "fromVersion": "1.5.4",
+      "sha256": "6f282bdbf69a7cfced43be6247cf4d010d2fa4ec55f43fe1cf306a5a070fadc6",
+      "size": 418609,
+      "url": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.5.8/YouTubeToolStudioApp-1.5.8-delta.nupkg"
     },
     "setup": {
-      "file": "YouTubeToolStudio-Setup.exe",
-      "sha256": "c726364fef2cddcdc7d76de6136738821912abebd2b2dc375145f7a71f7e189f",
-      "size": 164566185,
-      "url": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.5.4/YouTubeToolStudio-Setup.exe"
+      "file": "YouTubeToolStudio-1.5.8.exe",
+      "sha256": "5c64a3b1b44eb5b4eecf0ff29aad3bb558a27d344c26e3bc6e5f5e0d62ef3b2d",
+      "size": 164804805,
+      "url": "https://github.com/dengonquanofficial-svg/youtube_tool_studio/releases/download/v1.5.8/YouTubeToolStudio-1.5.8.exe"
     }
   },
   "licenseServer": "https://script.google.com/macros/s/AKfycbz4-2FWioPsjAeBMyIRYXGVJ5LlyqL45iS7IuyOhVEJJgHb9pJLSaOg6ffbMIIA3Cid/exec",
-  "_sig": "OUUHo1VtfIP7VnMUbn3aEJ5EOS0gd0bDhrNlzpRp8y02lytvL1NkenIKKvmfR2N4+dh5mUe1w7QEAZAL9me+m4O0i2xKxtaCVelalMXZawEdUGIX9Yl0QJSvh+zb6NPOQ7CoAGlIuQE3IlkJ4pJSW0OxsbkB55/0Ftz/RvMJCKC4HanIVLmb+pqme0OSWN/urWKVBSrSd0N2hBHtAp7SsYH+oPYII8s9scopYvOSRVMQREswJtzBzRlCOKaQOC4A50YAN6DI4ToatYDYgevYxxAG18AesMunUvLrNRtCpVnoP6ETInMFOG6cyEvH8d1/0uCR4DuYns3AptKUVyRTOg=="
+  "_sig": "n/LaSPLyTi9PEnUR1LUzcn4VwqHqSaLTm+BmiyoQiqpokBuB0DqCJngQIRSpdLe465jCh0KnnE3HjpaF++E6xMzrvTqD7hBvdRJp9sAJlUloTEdtV6+J1386Miemi7BB18VN6F/S0x5z1wzChCtfO9w5vEXUUBT9IX8RBv6sfhYa5h7iY2i4t9cu6ebwgGkiibttTXeW5M847GSx1vS/oi7tFo2DGZj4nSwqYOpEFIYv2Jig04tCJZYkiiK1zqbVRhc5gnpUStfwSjHjkeAzUO7QpvTvWDwUM0EQsDcE+9VU4DXJMx0Mi6Zjt0KjXLM+mJc2BWTqLHNj/uNTB1H71Q=="
 }
